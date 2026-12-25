@@ -5,7 +5,8 @@ Version:	1.28.0
 Release:	1
 License:	FDL v1.1+
 Group:		Documentation
-Source0:	https://pub.mate-desktop.org/releases/1.28/%{name}-%{version}.tar.xz
+#Source0Download: https://github.com/mate-desktop/mate-user-guide/releases
+Source0:	https://github.com/mate-desktop/mate-user-guide/releases/download/v%{version}/%{name}-%{version}.tar.xz
 # Source0-md5:	e845384a7cbbd1c29264e691453b34bb
 Patch0:		noarch-build.patch
 URL:		https://mate-desktop.org/
